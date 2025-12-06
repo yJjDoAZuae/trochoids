@@ -35,7 +35,18 @@
 
 /* Authors: Sagar Sachdev, Brady Moon, Jay Patrikar */
 
+#include <cmath>
+#include <tuple>
+#include <utility>
+#include <algorithm>
+#include <iostream>
+#include <cassert>
+#include <trochoids/DubinsStateSpace.h>
 #include "trochoids/trochoids.h"
+#include "trochoids/trochoid_utils.h"
+
+#define EPSILON 1e-5
+
 
 typedef std::vector<std::tuple<double, double, double>> Path;
 

@@ -35,13 +35,11 @@
 
 /* Author: Mark Moll, Brady Moon */
 
+#pragma once
+
 #ifndef TROCHOIDS_DUBINSSTATESPACE_H
 #define TROCHOIDS_DUBINSSTATESPACE_H
 
-#include <cassert>
-#include <iostream>
-#include <math.h>
-#include <vector>
 
 
 namespace Dubins

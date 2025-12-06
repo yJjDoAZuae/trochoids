@@ -35,8 +35,13 @@
 
 /* Author: Mark Moll, Brady Moon */
 
+#include <cassert>
+#include <iostream>
+#include <cmath>
+#include <vector>
 
 #include <trochoids/DubinsStateSpace.h>
+#include <trochoids/trochoids.h>
 
 
 namespace Dubins

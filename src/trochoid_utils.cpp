@@ -35,7 +35,9 @@
 
 /* Authors: Sagar Sachdev, Brady Moon, Jay Patrikar */
 
+#include <cmath>
 #include "trochoids/trochoid_utils.h"
+#include "trochoids/trochoids.h"
 
 typedef std::vector<std::tuple<double, double, double>> Path;
 

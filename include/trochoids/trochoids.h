@@ -35,19 +35,16 @@
 
 /* Authors: Sagar Sachdev, Brady Moon, Jay Patrikar */
 
+#pragma once
+
 #ifndef TROCHOIDS_TROCHOIDS_H
 #define TROCHOIDS_TROCHOIDS_H
 
-#define EPSILON 1e-5
-#include <math.h>
 #include <vector>
-#include <tuple>
-#include <utility>
-#include <algorithm>
-#include <iostream>
-#include <trochoids/DubinsStateSpace.h>
-#include "trochoids/trochoid_utils.h"
 
+#define M_PI   3.14159265358979323846
+#define M_PI_2 1.57079632679489661923
+#define M_2PI  6.28318530717958647693
 
 namespace trochoids
 {

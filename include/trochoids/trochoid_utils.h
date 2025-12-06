@@ -35,12 +35,13 @@
 
 /* Authors: Sagar Sachdev, Brady Moon, Jay Patrikar */
 
+#pragma once
+
 #ifndef TROCHOIDS_TROCHOID_UTILS_H
 #define TROCHOIDS_TROCHOID_UTILS_H
 
-#include "trochoids/trochoids.h"
+#include <vector>
 
-#define M_2PI 2.0*M_PI
 
 namespace trochoids
 {
